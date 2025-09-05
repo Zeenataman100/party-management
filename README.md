@@ -1,5 +1,9 @@
 # Party Management System (Angular) — Frontend
 
+## Credentials 
+username: gftpl
+password: aZh#pl|20^45
+
 ## Overview
 Angular frontend for Party Management System (CRUD for party records). Uses Angular Material and integrates with provided backend APIs (Postman collection included).
 
