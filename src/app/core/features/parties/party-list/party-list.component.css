@@ -1,0 +1,12 @@
+.header-row{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.spacer{flex:1 1 auto}
+.table-wrap{overflow:auto}
+.loading-wrapper{display:flex;justify-content:center;padding:40px}
+table {
+  width: 100%;
+}
+
+th.mat-header-cell,
+td.mat-cell {
+  padding: 12px;
+}

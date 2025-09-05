@@ -1,0 +1,24 @@
+ <mat-card *ngIf="party; else loadingTpl">
+    <mat-card-title>{{party.name}}</mat-card-title>
+    <mat-card-content>
+      <p><strong>Company:</strong> {{party.company_name}}</p>
+      <p><strong>Mobile:</strong> {{party.mobile_no}}</p>
+      <p><strong>Email:</strong> {{party.email}}</p>
+      <p><strong>Remark:</strong> {{party.remark}}</p>
+
+      <h4>Addresses</h4>
+      <div *ngFor="let a of party.address || []">
+        <p>{{a.address_line_1}} {{a.address_line_2}} - {{a.pincode}}</p>
+      </div>
+
+      <h4>Banks</h4>
+      <div *ngFor="let b of party.bank_id || []">
+        <p>{{b.bank_name}} - {{b.account_no}}</p>
+      </div>
+    </mat-card-content>
+    <mat-card-actions>
+      <button mat-flat-button color="primary" [routerLink]="['/parties', party.id, 'edit']">Edit</button>
+      <button mat-button routerLink="/parties">Back</button>
+    </mat-card-actions>
+  </mat-card>
+  <ng-template #loadingTpl><div class="loading"><mat-spinner></mat-spinner></div></ng-template>

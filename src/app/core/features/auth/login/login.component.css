@@ -1,0 +1,4 @@
+.login-wrap{display:flex;align-items:center;justify-content:center;height:80vh}
+.login-card{width:360px;padding:8px}
+.full{width:100%}
+.actions{display:flex;justify-content:flex-end;margin-top:12px}
